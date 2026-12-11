@@ -1,314 +1,241 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Trade With Mohit Agrawal</title>
-    <!-- Premium Fonts -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Cabinet+Grotesk:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    
-    <style>
-        /* Modern Reset to completely eliminate scrolling */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            -webkit-tap-highlight-color: transparent;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>Khaiwal | Join Telegram</title>
 
-        html, body {
-            width: 100%;
-            height: 100%;
-            overflow: hidden; /* Strict no-scroll constraint */
-            background-color: #040811; 
-            font-family: 'Inter', sans-serif;
-        }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-        body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: radial-gradient(circle at top right, rgba(0, 82, 212, 0.15), transparent 60%),
-                        radial-gradient(circle at bottom left, rgba(67, 198, 172, 0.08), transparent 50%),
-                        #050b18;
-        }
+body {
+  background: #080808;
+  color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 22px 12px;
+}
 
-        /* Screen Wrapper Optimized for iPhone & Android aspect ratios */
-        .app-container {
-            width: 100%;
-            max-width: 420px;
-            height: 100%;
-            padding: 24px 20px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between; /* Dynamic height allocation */
-            position: relative;
-        }
+.container {
+  width: 100%;
+  max-width: 390px;
+  margin: auto;
+  text-align: center;
+  border: 1px solid #9e772b;
+  border-radius: 16px;
+  padding: 24px 18px;
+  background: linear-gradient(160deg, #17130b, #090909 60%);
+  box-shadow: 0 0 22px #c69b3520;
+}
 
-        /* Top Brand Block */
-        .header-section {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-        }
+.logo-box {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 15px;
+  border: 2px solid #d5ac50;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #211a0d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
-        .logo-frame {
-            width: 70px;
-            height: 70px;
-            border-radius: 20px;
-            background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.01));
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 12px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
-        }
+.logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 
-        .logo-img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-        }
+.logo-text {
+  color: #f1cc72;
+  font-size: 25px;
+  font-weight: bold;
+}
 
-        .brand-title {
-            font-family: 'Cabinet Grotesk', sans-serif;
-            font-size: 24px;
-            font-weight: 800;
-            color: #ffffff;
-            letter-spacing: -0.5px;
-            line-height: 1.2;
-        }
+h1 {
+  color: #edc76b;
+  font-size: 25px;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
 
-        .sebi-badge {
-            margin-top: 6px;
-            background: rgba(0, 184, 148, 0.1);
-            border: 1px solid rgba(0, 184, 148, 0.25);
-            color: #00b894;
-            padding: 4px 14px;
-            border-radius: 50px;
-            font-size: 11px;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-        }
+.subtitle {
+  color: #c9c1ad;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-bottom: 19px;
+}
 
-        /* Main Dynamic Core Perks Window */
-        .perks-list {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            margin: 15px 0;
-        }
+.line {
+  width: 65px;
+  height: 2px;
+  background: #d7ae50;
+  margin: 0 auto 18px;
+}
 
-        .perk-card {
-            background: rgba(255, 255, 255, 0.02);
-            border: 1px solid rgba(255, 255, 255, 0.04);
-            border-radius: 16px;
-            padding: 14px 16px;
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            transition: background 0.2s;
-        }
+.info {
+  border: 1px solid #5e4921;
+  border-radius: 10px;
+  padding: 14px 10px;
+  margin-bottom: 18px;
+  background: #ffffff05;
+}
 
-        .perk-icon {
-            width: 36px;
-            height: 36px;
-            border-radius: 12px;
-            background: rgba(255, 255, 255, 0.03);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 16px;
-            flex-shrink: 0;
-            border: 1px solid rgba(255,255,255,0.02);
-        }
+.info h2 {
+  color: #eac66f;
+  font-size: 15px;
+  margin-bottom: 7px;
+}
 
-        .perk-details {
-            display: flex;
-            flex-direction: column;
-            text-align: left;
-        }
+.info p {
+  color: #c9c9c9;
+  font-size: 12px;
+  line-height: 1.7;
+}
 
-        .perk-main {
-            color: #ffffff;
-            font-size: 13.5px;
-            font-weight: 600;
-            line-height: 1.3;
-        }
+.join-btn {
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  color: #171107;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 14px 10px;
+  border-radius: 9px;
+  background: linear-gradient(100deg, #b88627, #ffe69a, #c39536);
+  background-size: 200% auto;
+  animation: shine 3s linear infinite;
+  box-shadow: 0 0 15px #d9ae4840;
+}
 
-        /* Call To Action Block Layout */
-        .action-container {
-            width: 100%;
-            text-align: center;
-        }
+@keyframes shine {
+  to { background-position: 200% center; }
+}
 
-        .subscribers-count {
-            font-size: 12px;
-            color: #64748b;
-            font-weight: 500;
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-        }
+.upload {
+  display: inline-block;
+  margin-top: 13px;
+  font-size: 11px;
+  color: #d7bd7c;
+  cursor: pointer;
+}
 
-        .pulse-dot {
-            width: 6px;
-            height: 6px;
-            background-color: #22c55e;
-            border-radius: 50%;
-            box-shadow: 0 0 8px #22c55e;
-        }
+.upload input {
+  display: none;
+}
 
-        .telegram-btn {
-            width: 100%;
-            background: linear-gradient(135deg, #0088cc 0%, #0077b5 100%);
-            color: #ffffff;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            padding: 16px;
-            border-radius: 18px;
-            font-size: 16px;
-            font-weight: 600;
-            box-shadow: 0 10px 25px rgba(0, 136, 204, 0.3);
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
+.note {
+  color: #898989;
+  font-size: 10px;
+  line-height: 1.6;
+  margin-top: 16px;
+}
 
-        .telegram-btn:active {
-            transform: scale(0.98);
-        }
+.footer {
+  margin-top: 23px;
+  padding-top: 15px;
+  border-top: 1px solid #493a20;
+  font-size: 11px;
+  color: #b8b8b8;
+}
 
-        .telegram-btn svg {
-            width: 18px;
-            height: 18px;
-            fill: currentColor;
-        }
+.footer a {
+  color: #edc76b;
+  text-decoration: none;
+  font-weight: bold;
+}
 
-        /* Bottom compliance / attribution structure */
-        .footer-area {
-            margin-top: 15px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .disclaimer-text {
-            font-size: 9px;
-            color: #475569;
-            line-height: 1.4;
-            text-align: center;
-            padding: 0 10px;
-        }
-
-        .powered-by {
-            font-size: 11px;
-            color: #475569;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 4px;
-            font-weight: 500;
-            padding: 4px 10px;
-            transition: color 0.2s;
-        }
-
-        .powered-by strong {
-            color: #0088cc;
-            font-weight: 600;
-        }
-
-        .powered-by:hover {
-            color: #64748b;
-        }
-    </style>
+@media (max-width: 360px) {
+  .container { padding: 20px 14px; }
+  h1 { font-size: 22px; }
+}
+</style>
 </head>
+
 <body>
 
-    <div class="app-container">
-        
-        
-        <div class="header-section">
-            <div class="logo-frame">
-                <!-- Using logo.png directly as requested -->
-                <img src="logo.png" alt="Logo" class="logo-img">
-            </div>
-            <h1 class="brand-title">Trade With<br>Mohit Agrawal</h1>
-            <!-- SEBI Registration Content Insertion -->
-            <div class="sebi-badge">SEBI Registered (INH000011954)</div>
-        </div>
+<main class="container">
 
-        <!-- Scroll-Free Content Layout Grid -->
-        <div class="perks-list">
-            
-            <div class="perk-card">
-                <div class="perk-icon">📊</div>
-                <div class="perk-details">
-                    <span class="perk-main">Daily Intraday Index & Stock Option Calls</span>
-                </div>
-            </div>
+  <div class="logo-box">
+    <img id="logo" alt="Khaiwal Logo"
+      src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23211a0d'/%3E%3Ctext x='50' y='59' font-size='22' font-weight='bold' text-anchor='middle' fill='%23edc76b'%3EKW%3C/text%3E%3C/svg%3E">
+  </div>
 
-            <div class="perk-card">
-                <div class="perk-icon">📈</div>
-                <div class="perk-details">
-                    <span class="perk-main">Short-Term & Long-Term Trading Ideas</span>
-                </div>
-            </div>
+  <h1>KHAIWAL</h1>
+  <div class="line"></div>
 
-            <div class="perk-card">
-                <div class="perk-icon">🎯</div>
-                <div class="perk-details">
-                    <span class="perk-main">Proper Advanced Entry & Exit Points</span>
-                </div>
-            </div>
+  <p class="subtitle">
+    Welcome to Our Official Telegram Channel
+  </p>
 
-            <div class="perk-card">
-                <div class="perk-icon">🛡</div>
-                <div class="perk-details">
-                    <span class="perk-main">Effective Risk Management System</span>
-                </div>
-            </div>
+  <section class="info">
+    <h2>JOIN OUR TELEGRAM</h2>
+    <p>
+      Join our Telegram channel for updates and
+      information. Stay connected with our community.
+    </p>
+  </section>
 
-        </div>
+  <!-- Replace YOUR_TELEGRAM_LINK with your channel URL -->
+  <a class="join-btn"
+     id="joinBtn"
+     href="https://t.me/"
+     target="_blank"
+     rel="noopener noreferrer">
+    ✦ JOIN TELEGRAM CHANNEL ✦
+  </a>
 
-        <!-- Interactive Lower Action Control -->
-        <div class="action-container">
-            <div class="subscribers-count">
-                <div class="pulse-dot"></div>
-                485,000+ subscribers
-            </div>
-            
-            <!-- Telegram Action Configuration -->
-            <!-- ACTION REQUIRED: Paste your main channel destination URL inside the href attribute below -->
-            <a href="https://t.me" class="telegram-btn" target="_blank">
-                <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.47-.52-.17L7.69 13.38l-4.11-1.28c-.9-.28-.92-.9.19-1.33l16.1-6.2c.74-.27 1.39.17 1.15 1.16l-2.74 12.91c-.2.92-.75 1.15-1.52.72l-4.18-3.08-2.02 1.95c-.22.22-.41.41-.83.41z"/></svg>
-                Join Us On Telegram
-            </a>
-        </div>
+  <label class="upload">
+    📷 Change Logo / Photo
+    <input type="file" id="photoInput" accept="image/*">
+  </label>
 
-        <!-- Legal Notice & Custom Anchor Footer Group -->
-        <div class="footer-area">
-            <p class="disclaimer-text">
-                Risk Disclaimer: Investment in Securities market are subject to market risks. Read all documents carefully before investing.
-            </p>
-            
-            <!-- Powered by Snowads with your custom Telegram link redirect integration -->
-            <!-- ACTION REQUIRED: Paste your custom tracking/agency Telegram redirect link inside the href attribute below -->
-            <a href="https://t.me" class="powered-by" target="_blank">
-                Powered by <strong>Snowads</strong>
-            </a>
-        </div>
+  <p class="note">
+    Please use this page responsibly. No result or
+    earning is guaranteed.
+  </p>
 
-    </div>
+  <footer class="footer">
+    Ad Managed By
+    <a href="https://t.me/" target="_blank"
+       rel="noopener noreferrer">
+      Adsbig Agency
+    </a>
+  </footer>
+
+</main>
+
+<script>
+const photoInput = document.getElementById("photoInput");
+const logo = document.getElementById("logo");
+
+photoInput.addEventListener("change", function () {
+  const file = this.files[0];
+
+  if (file && file.type.startsWith("image/")) {
+    const reader = new FileReader();
+
+    reader.onload = function (event) {
+      logo.src = event.target.result;
+    };
+
+    reader.readAsDataURL(file);
+  }
+});
+
+// Add your actual Telegram channel link here:
+const telegramLink = "";
+
+if (telegramLink.startsWith("https://t.me/")) {
+  document.getElementById("joinBtn").href = telegramLink;
+}
+</script>
 
 </body>
 </html>
